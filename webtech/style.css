@@ -1,0 +1,8 @@
+body{font-family:system-ui,Segoe UI,Arial;margin:20px}
+section{margin:12px 0}
+#box{padding:16px;border:1px solid #ccc;width:200px}
+#hoverBox{width:150px;height:60px;border:1px solid #222;display:flex;align-items:center;justify-content:center}
+.error{color:#b00}
+li.completed{text-decoration:line-through;color:#666}
+#tasks li{display:flex;gap:8px;align-items:center}
+button{cursor:pointer}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JS Basics — ToDo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>To-Do & DOM Demo</h1>
+
+  <section id="intro">
+    <button id="alertBtn">Show alert</button>
+    <p id="consoleText"></p>
+  </section>
+
+  <section id="vars">
+    <button id="showVars">Show variables (console)</button>
+  </section>
+
+  <section id="changeContent">
+    <p id="para">final text</p>
+    <button id="changePara">Change text</button>
+  </section>
+
+  <section id="styleBox">
+    <div id="box">Box text</div>
+    <button id="bgBtn">Change bg</button>
+    <button id="fontBtn">Change font size</button>
+  </section>
+
+  <section id="listSection">
+    <ul id="list">
+      <li>Item 1</li>
+    </ul>
+    <button id="addItem">Add Item</button>
+    <button id="removeItem">Remove Item</button>
+  </section>
+
+  <section id="mouseEvents">
+    <div id="hoverBox">Hover me</div>
+  </section>
+
+  <section id="keyboard">
+    <input id="textInput" placeholder="Type here" />
+    <p>Value: <span id="liveValue"></span></p>
+  </section>
+
+  <section id="formSection">
+    <form id="simpleForm" novalidate>
+      <input id="name" placeholder="Name" />
+      <input id="email" placeholder="Email" />
+      <input id="pass" type="password" placeholder="Password" />
+      <button type="submit">Submit</button>
+      <p id="formError" class="error"></p>
+    </form>
+  </section>
+
+  <section id="todo">
+    <input id="taskText" placeholder="New task" />
+    <button id="addTask">Add Task</button>
+    <ul id="tasks"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
